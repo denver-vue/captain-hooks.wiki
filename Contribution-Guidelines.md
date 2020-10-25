@@ -4,7 +4,14 @@ Contributors to Captain Hooks are expected to know and follow our [Code of Condu
 
 ## Development Setup
 
+To set up the project, run `npm install`. 
+
+To run the tests, run `npm test`. 
+
 ## Relevant Documentation
+
+* [Vue.js 3.0](https://v3.vuejs.org/guide/introduction.html)
+  * [Composition API](https://composition-api.vuejs.org/api.html#setup)
 
 ## Demo Project Setup
 
